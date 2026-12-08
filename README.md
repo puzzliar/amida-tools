@@ -1,3 +1,6 @@
+> **⚠ 移転しました（2026-12）**: 運営ツールは https://tools.puzzliar.jp/amida/ （リポジトリ [`puzzliar/tools`](https://github.com/puzzliar/tools) の `amida/`）に移りました。
+> このリポジトリは `amida.puzzliar.jp` から新URLへの転送専用です。`index.html` / `tool.html` / `present.html` / `404.html` は転送ページで、開発は `puzzliar/tools` で行ってください。
+
 # 削減アミダクジ — 運営ツール（GitHub Pages デプロイ用）
 
 リアル交渉ゲーム「削減アミダクジ」の運営ツール一式。
